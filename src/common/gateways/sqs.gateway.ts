@@ -1,8 +1,4 @@
-import {
-  SendMessageCommand,
-  SendMessageRequest,
-  SQSClient,
-} from '@aws-sdk/client-sqs';
+import { SendMessageRequest, SQSClient } from '@aws-sdk/client-sqs';
 import { Injectable } from '@nestjs/common';
 import { INotificationGateway } from '@common/gateways/interfaces/i-notification.gateway';
 
